@@ -10,11 +10,11 @@ Wird zum stagen von files, commiten und pushen verwendet (git usage Punkt 3,7,8)
 ##git usage
 
 1. git clone https://github.com/matrixjc122/worldX735.git
-2. git checkout -b <branchname>
+2. git checkout -b **branchname**
 3.  do your commits
 4. git pull
 5. git checkout master
-6. git merge --no-ff <branchname>
+6. git merge --no-ff **branchname**
 7. solve merge conflicts
 8. git push
 
