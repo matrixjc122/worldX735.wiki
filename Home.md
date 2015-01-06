@@ -21,3 +21,4 @@ Wird zum stagen von files, commiten und pushen verwendet (git usage Punkt 3,7,8)
 ##ToDO:
 
 - random prefab acces by drop coral (Select Trichter choose [trichterA trichterB trichterC]
+- BAKE it, preeditorsetup
