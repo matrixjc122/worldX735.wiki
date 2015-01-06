@@ -5,7 +5,7 @@ Zeigt momentanen repositpry status an. Kann auch zum wechseln der banchs genutzt
 
 ###git gui
 
-Wird zum stagen von files, commiten und pushen verwendet (git usage Punkt 3,8)
+Wird zum stagen von files, commiten und pushen verwendet (git usage Punkt 3,7)
 
 ##git usage
 
