@@ -1,14 +1,13 @@
-Hilfreiche Tools für git
+##Hilfreiche Tools für git
 
-gitk --all
- 
+###gitk --all
 Zeigt momentanen repositpry status an. Kann auch zum wechseln der banchs genutzt werden (git usage Punkt 2,5).
 
-git gui
+###git gui
 
 Wird zum stagen von files, commiten und pushen verwendet (git usage Punkt 3,8)
 
-git usage
+##git usage
 
 1. git clone https://github.com/matrixjc122/worldX735.git
 2. git checkout -b <branchname>
@@ -19,6 +18,6 @@ git usage
 7  solve merge conflicts
 8. git push
 
-ToDO:
+##ToDO:
 
 - random prefab acces by drop coral (Select Trichter choose [trichterA trichterB trichterC]
